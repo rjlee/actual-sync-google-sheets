@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/rjlee/actual-sync-google-sheets/compare/v1.2.0...v1.2.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([d9570fc](https://github.com/rjlee/actual-sync-google-sheets/commit/d9570fc7a5b51b13f47c11b04f53abe51ed18917))
+
 # [1.2.0](https://github.com/rjlee/actual-sync-google-sheets/compare/v1.1.0...v1.2.0) (2026-03-21)
 
 
